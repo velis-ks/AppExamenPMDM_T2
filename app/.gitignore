@@ -1,0 +1,21 @@
+/build
+# --- Basura de compilación (Lo que más ocupa) ---
+.gradle/
+build/
+app/build/
+*/build/
+
+# --- Configuración local (CRÍTICO) ---
+local.properties
+
+# --- Archivos del IDE (Android Studio) ---
+.idea/
+.kotlin/
+*.iml
+*.DS_Store
+
+# --- Archivos generados temporales ---
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
